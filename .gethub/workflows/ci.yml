@@ -3,7 +3,7 @@ name: StaffFlow Milestone 1 Checks
 on:
   push:
   pull_request:
-
+  workflow_dispatch
 jobs:
   verify:
     runs-on: ubuntu-latest
