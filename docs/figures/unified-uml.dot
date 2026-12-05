@@ -1,0 +1,13 @@
+digraph UML {
+ graph [bgcolor="white", rankdir=LR, pad="0.22", nodesep="0.7", ranksep="0.75", fontname="DejaVu Sans"];
+ node [shape=record, fontname="DejaVu Sans", fontsize=14, style="filled", fillcolor="#EDF4FE", color="#526B88", penwidth=1.5];
+ Employee [label="{Employee| - employeeId: String\\l - fullName: String\\l| + getId(): String\\l + getName(): String\\l}"];
+ LeavePeriod [fillcolor="#E9F7EC", label="{LeavePeriod| - startInclusive: LocalDate\\l - endExclusive: LocalDate\\l| + overlaps(other): bool\\l + getStart(): LocalDate\\l + getEndExclusive(): LocalDate\\l}"];
+ LeaveRequest [label="{LeaveRequest| - requestId: String\\l - employeeId: String\\l - period: LeavePeriod\\l| + getId(): String\\l + getPeriod(): LeavePeriod\\l}"];
+ LeaveCoordinator [fillcolor="#FFF4E2", label="{LeaveCoordinator| - employees: List\\l - approvedLeave: List\\l| + recordApprovedLeave(...): RequestResult\\l + checkAvailability(...): AvailabilityResult\\l + snapshot(): List\\l}"];
+ edge [fontname="DejaVu Sans", fontsize=11, color="#4D5D73", arrowsize=0.7];
+ LeaveCoordinator -> Employee [label="knows 0..*"];
+ LeaveCoordinator -> LeaveRequest [label="stores 0..*"];
+ LeaveRequest -> LeavePeriod [label="has one"];
+ LeaveRequest -> Employee [label="belongs to"];
+}
