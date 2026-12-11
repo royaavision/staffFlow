@@ -131,3 +131,14 @@ The five examples use `E01 = Sara` and `E02 = Dalia`. Date periods are **`[start
 ## 5. Acceptance specifications vs definition of done
 
 The examples above establish the behaviour for **US-03 only**. The shared Definition of Done in Deliverable 1.5 additionally requires review, documentation, integration, repeatable checks and a demonstrable result. Passing these five future tests alone would not prove that all HR features or production concerns work.
+
+
+## Clarification: Leave Availability Results
+
+- AVAILABLE: The employee has no approved leave overlapping the requested dates. This does not automatically approve a new request.
+- UNAVAILABLE: The employee already has approved leave overlapping at least one of the requested dates.
+- INVALID_PERIOD: The end date is not later than the start date.
+
+Important rule: Checking availability must never create, delete, or change an employee's leave records.
+
+Date example: Existing leave from January 10 to January 12 (end excluded) does not overlap a new period starting January 12.
