@@ -1,37 +1,46 @@
-# Peer review evidence — Milestone 1
+# Peer Review Evidence — Milestone 1
 
-Status: done. Israa reviewed and approved Ruya's pull request #1 on GitHub.
+## Pull Request Details
 
-| Item | Details |
-|---|---|
-| Repository | https://github.com/royaavision/staffFlow |
-| Pull request | #1 — https://github.com/royaavision/staffFlow/pull/1 |
-| PR title | Clarify employee leave availability rules |
-| Author | Ruya Hashim Muhammad (royaavision) |
-| Reviewer | Israa Fateh Qasim (israafateh98-png) |
-| Commit reviewed | 2a717fd, branch docs/clarify-availability-rule |
-| File reviewed | docs/milestone-1/03-backlog-and-acceptance.md (new "Clarification: Leave Availability Results" section) |
-| Review link | https://github.com/royaavision/staffFlow/pull/1#pullrequestreview-6314988850 |
-| Decision | Approved |
-| Merged | Not yet |
+- PR number: #1
+- PR link: https://github.com/royaavision/staffFlow/pull/1
+- Author: Ruya Hashim Muhammad (royaavision)
+- Peer reviewer: Israa Fateh Qasim (israafateh98-png)
+- Review decision: Approved
+- Merge status: Successfully merged into main
+- Review date: December 12, 2026
 
-## What I checked
+## Review Findings
 
-- The three results (AVAILABLE, UNAVAILABLE, INVALID_PERIOD) are explained clearly.
-- Checking availability is read-only. It does not add, delete or change any leave records.
-- Dates use an excluded end date. Leave from Jan 10 to Jan 12 does not clash with a new period starting Jan 12.
+Israa reviewed the leave availability clarification in Deliverable 1.3.
 
-## Suggestions I made
+She verified:
+- AVAILABLE and UNAVAILABLE are explained.
+- INVALID_PERIOD identifies invalid date ranges.
+- Checking availability does not modify leave records.
+- Date intervals use an excluded end date.
 
-1. UNAVAILABLE should say "approved leave for the same employee", like the README does.
-2. Write the date example as [2027-01-10, 2027-01-12) so it matches the rest of the file.
+Israa suggested:
+1. Clarifying that overlap concerns the same employee.
+2. Using [2027-01-10, 2027-01-12) as the date example.
 
-These are not fixed yet.
+Ruya applied both corrections before merging Pull Request #1.
 
-## Automatic check (CI)
+## Hosted GitHub Actions
 
-Not working yet. The workflow folder is named `.gethub` instead of `.github`, so GitHub Actions never runs. We also have not run `bash scripts/check.sh` locally yet.
+Workflow: .github/workflows/ci.yml
 
-## Not reviewed in this PR
+Verification command: bash scripts/check.sh
 
-This PR only changed one section of 03-backlog-and-acceptance.md, so the other documents (vision, UML, wireframes, capacity plan) were not part of this review.
+The first automated run failed because this evidence document lacked required labels.
+
+Initial run:
+https://github.com/royaavision/staffFlow/actions/runs/49023891892
+
+This document corrects those missing labels. The latest workflow result must be checked in GitHub Actions.
+
+## Review Limitations
+
+Pull Request #1 reviewed the leave availability clarification, not every Milestone 1 document.
+
+The automatic checks verify documentation structure. They do not demonstrate a working HR application.
