@@ -136,9 +136,9 @@ The examples above establish the behaviour for **US-03 only**. The shared Defini
 ## Clarification: Leave Availability Results
 
 - AVAILABLE: The employee has no approved leave overlapping the requested dates. This does not automatically approve a new request.
-- UNAVAILABLE: The employee already has approved leave overlapping at least one of the requested dates.
+- UNAVAILABLE: The same employee already has approved leave overlapping at least one of the requested dates.
 - INVALID_PERIOD: The end date is not later than the start date.
 
 Important rule: Checking availability must never create, delete, or change an employee's leave records.
 
-Date example: Existing leave from January 10 to January 12 (end excluded) does not overlap a new period starting January 12.
+Date example: Existing approved leave [2027-01-10, 2027-01-12) does not overlap a new period starting on 2027-01-12.
