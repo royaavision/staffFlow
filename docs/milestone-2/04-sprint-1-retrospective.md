@@ -22,10 +22,10 @@
 
 Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hours**, 3 hours coordination/admin reserve (18.75%), 13 net planning hours, 10 selected work hours, and 3 unallocated uncertainty-buffer hours. Those were marked **provisional**, not measured attendance or confirmed actual Sprint 1 hours. No real time logs were provided for Sprint 1; claiming numeric actuals would be fabricated.
 
-| Capacity/accounting item | Milestone 1 provisional forecast | Verified actual Sprint 1 | Variance and explanation |
-|---|---:|---|---|
-| Ruya available | 8 h | **Team to enter from real log** | Calculate `actual - 8` after verifying |
-| Israa available | 8 h | **Team to enter from real log** | Calculate `actual - 8` after verifying |
+| Capacity/accounting item | Milestone 1 provisional forecast | Self-reported estimated actual hours | Variance and explanation |
+|---|---|---|---|
+| Ruya available | 8 h | Approximately 2 h on Dec 12, 2026; total pending | Final variance pending |
+| Israa available | 8 h | Approximately 2 h so far; final total pending | Final variance pending |
 | Total gross available | 16 h | **Team to enter** | — |
 | Coordination and administration | 3 h reserved | **Team to enter** | — |
 | Net planning budget | 13 h | **Team to calculate** | — |
