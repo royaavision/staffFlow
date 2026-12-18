@@ -30,7 +30,7 @@
 | **GREEN — minimal correction** | Inject `Clock`; before storage, call `clock.today()` and let `LeavePolicy.evaluate` return `DENY(PAST_START)` for start before the fixed date. Convert to `REJECTED_PAST_DATE` without saving. | Hypothetical green, not executed |
 | **REFACTOR — preserve behaviour** | Relocate time acquisition to the narrow `Clock` interface and keep policy evaluation pure. Replace direct `LocalDate.now()` calls with injection; rerun (if implemented) all past/today/future cases to guard against regressions. | Proposed refactor; no program/test run claimed |
 
-## 4. Arrange–Act–Assert (AAA) specification table — 18 scenarios
+## 4. Arrange–Act–Assert (AAA) specification table — 19 scenarios
 
 All cases are **specifications, not test execution results**. `S0` means unchanged complete store snapshot; `+LR` means exactly one new approved record, otherwise identical pre-existing records. `N=0/1` denotes calls to the injected notification spy. `E01 = STANDARD (max 2 days)`, `E02 = SENIOR (max 4 days)`. `clock = 2027-01-09` in record cases unless overridden. Seeded `LR001` means `E01 [2027-01-10, 2027-01-12)`; `LR002` means `E02 [2027-01-10, 2027-01-12)`.
 
@@ -54,6 +54,7 @@ All cases are **specifications, not test execution results**. `S0` means unchang
 | **T16** | E01 known; empty store; fixed clock Jan9 | Record E01 `[Jan09, Jan11)` | `CONFIRMED(id)` (today allowed); +1 record; `N=1` |
 | **T17** | E01, empty store; failing notification double; fixed clock Jan9 | Record E01 `[Jan10, Jan12)` | `CONFIRMED_NOTIFICATION_FAILED(id)`; +1 stored record; exactly **one attempted send**; no rollback or retry |
 | **T18** | E01, empty store; spy; deliberately failing atomic store fake | Record E01 `[Jan10, Jan12)` | `STORAGE_FAILED`; `S0`; `N=0`; no confirmation ID returned |
+| *T19* | LR001 stored for E01 [Jan10, Jan12); snapshot S0 | Query E01 [Jan10, Jan11) | UNAVAILABLE because the requested period is inside the existing leave; store S0; save=0, N=0 |
 
 **Additional off-by-one mutations targeted:** T03 detects incorrect inclusive-end overlap (`<=` instead of `<`), T11–T14 detect `>= max` mistaken rejection, T15–T16 detect `start <= today` mistaken rejection. T05–T06 guard invalid construction. T01–T07 and T09/T12/T14/T15/T18 assert full non-mutation, not only text output.
 
@@ -77,7 +78,7 @@ All cases are **specifications, not test execution results**. `S0` means unchang
 
 ## 6. Test implementation mapping (optional extension, NOT included)
 
-Were Java 17 / JUnit 5 used later, each row would become a named `@Test` with `// Arrange`, `// Act`, and `// Assert`, using an in-memory fake store and fixed clock rather than the wall clock. Mockito could verify exact notification calls or a handwritten spy could record them. **Milestone 2 allows the table and simulated Red–Green–Refactor episodes without implementing these tests.** Do not report these as 18 passing software tests.
+Were Java 17 / JUnit 5 used later, each row would become a named `@Test` with `// Arrange`, `// Act`, and `// Assert`, using an in-memory fake store and fixed clock rather than the wall clock. Mockito could verify exact notification calls or a handwritten spy could record them. **Milestone 2 allows the table and simulated Red–Green–Refactor episodes without implementing these tests.** Do not report these as 19 passing software tests.
 
 ## 7. What a real peer reviewer should check
 
