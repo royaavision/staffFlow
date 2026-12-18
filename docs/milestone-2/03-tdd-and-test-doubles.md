@@ -78,7 +78,7 @@ All cases are **specifications, not test execution results**. `S0` means unchang
 
 ## 6. Test implementation mapping (optional extension, NOT included)
 
-Were Java 17 / JUnit 5 used later, each row would become a named `@Test` with `// Arrange`, `// Act`, and `// Assert`, using an in-memory fake store and fixed clock rather than the wall clock. Mockito could verify exact notification calls or a handwritten spy could record them. **Milestone 2 allows the table and simulated Red–Green–Refactor episodes without implementing these tests.** Do not report these as 18 passing software tests.
+Were Java 17 / JUnit 5 used later, each row would become a named `@Test` with `// Arrange`, `// Act`, and `// Assert`, using an in-memory fake store and fixed clock rather than the wall clock. Mockito could verify exact notification calls or a handwritten spy could record them. **Milestone 2 allows the table and simulated Red–Green–Refactor episodes without implementing these tests.** Do not report these as 19 passing software tests.
 
 ## 7. What a real peer reviewer should check
 
