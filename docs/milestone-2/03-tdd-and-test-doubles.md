@@ -30,7 +30,7 @@
 | **GREEN — minimal correction** | Inject `Clock`; before storage, call `clock.today()` and let `LeavePolicy.evaluate` return `DENY(PAST_START)` for start before the fixed date. Convert to `REJECTED_PAST_DATE` without saving. | Hypothetical green, not executed |
 | **REFACTOR — preserve behaviour** | Relocate time acquisition to the narrow `Clock` interface and keep policy evaluation pure. Replace direct `LocalDate.now()` calls with injection; rerun (if implemented) all past/today/future cases to guard against regressions. | Proposed refactor; no program/test run claimed |
 
-## 4. Arrange–Act–Assert (AAA) specification table — 18 scenarios
+## 4. Arrange–Act–Assert (AAA) specification table — 19 scenarios
 
 All cases are **specifications, not test execution results**. `S0` means unchanged complete store snapshot; `+LR` means exactly one new approved record, otherwise identical pre-existing records. `N=0/1` denotes calls to the injected notification spy. `E01 = STANDARD (max 2 days)`, `E02 = SENIOR (max 4 days)`. `clock = 2027-01-09` in record cases unless overridden. Seeded `LR001` means `E01 [2027-01-10, 2027-01-12)`; `LR002` means `E02 [2027-01-10, 2027-01-12)`.
 
