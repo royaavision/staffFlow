@@ -1,7 +1,7 @@
 # Deliverable 2.4 — Sprint 1 review, pull-request evidence and retrospective
 
 **Team:** Ruya Hashim Muhammad and Israa Fateh Qasim.  
-**Evidence status:** The **Milestone 1** peer-reviewed PR #1 and hosted documentation CI are verified historical work, not the two **Sprint 1** peer reviews requested for Milestone 2. The Sprint 1 PRs, real time spent and team retrospective **must be completed by the students**. Do not claim they happened simply because this document exists.
+**Evidence status:** Milestone 1 PR #1 was previously reviewed and merged. For Milestone 2, PR #2 and PR #3 have both received genuine peer reviews, corrections, approvals, and successful merges into `main`. GitHub checks passed for both PRs. Earlier working-hour estimates are recorded; final total hours and team confirmation are still pending. The TDD scenarios are specifications, not executed software tests.
 
 ## 1. Sprint goal, outcomes and workboard
 
@@ -24,9 +24,9 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 
 | Capacity/accounting item | Milestone 1 provisional forecast | Self-reported estimated actual hours | Variance and explanation |
 |---|---|---|---|
-| Ruya available | 8 h | Approximately 2 h on Dec 12, 2026; total pending | Final variance pending |
-| Israa available | 8 h | Approximately 2 h so far; final total pending | Final variance pending |
-| Total gross available | 16 h | **Team to enter** | — |
+| Ruya available | 8 h | Approximately 1.5 h on earlier Milestone 2 work; later work not yet included | Final variance pending |
+| Israa available | 8 h | Approximately 2 h on earlier Milestone 2 work; later work not yet included | Final variance pending |
+| Total gross available | 16 h | At least 3.5 h (earlier work only; later work not yet included) | Final variance pending |
 | Coordination and administration | 3 h reserved | **Team to enter** | — |
 | Net planning budget | 13 h | **Team to calculate** | — |
 | Tasks planned | 10 h | **Team to enter actual task hours** | — |
@@ -38,17 +38,17 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 
 **Requirement:** At least **two substantive PR reviews during Sprint 1**, each checking a SOLID contract or AAA completeness and identifying a concrete improvement. The previously merged [Milestone 1 PR #1](https://github.com/royaavision/staffFlow/pull/1) does **not** replace two new Milestone 2 reviews.
 
-| Evidence | Sprint 1 PR A — SOLID/interfaces | Sprint 1 PR B — TDD/retro |
+| Evidence | PR A — Milestone 2 design/specification package | PR B — T19 boundary-test improvement |
 |---|---|---|
-| PR URL/number | [PR #2](https://github.com/royaavision/staffFlow/pull/2)| **Fill after real PR exists** |
-| Author / reviewer | Ruya authors; Israa reviews (suggested) | Israa authors/revises; Ruya reviews (suggested) |
-| Files under review | `01-smells-and-solid-model.md`, `02-interfaces-and-dip.md` | `03-tdd-and-test-doubles.md`, `04-sprint-1-retrospective.md` |
-| Reviewer focus | LSP pre/post conditions, SRP/OCP diagram, narrow interfaces and failure ordering | At least 10 AAA cases, off-by-one, unchanged state, clocks, spy/fault-double expectations |
-| Concrete improvement identified | Israa identified missing actual working hours in `04-sprint-1-retrospective.md`, line 27, and requested that both students' hours be recorded. | **Enter exact real reviewer observation and file/section** |
-| Author correction / commit link | Ruya updated both students' estimated working hours in commit "Update Milestone 2 working hours" on PR #2, replied to Israa's feedback, and resolved the conversation. | **Enter actual edit or explain why suggestion declined** |
-| Review outcome and URL | [PR #2 review](https://github.com/royaavision/staffFlow/pull/2) — Israa submitted Request changes; follow-up approval pending. | **Enter actual GitHub review link** |
-| CI check/run URL | 2 successful GitHub checks on PR #2; exact run link pending | **Enter actual hosted run result** |
-| Merge status | **Pending** | **Pending** |
+| PR URL/number | [PR #2](https://github.com/royaavision/staffFlow/pull/2) | [PR #3](https://github.com/royaavision/staffFlow/pull/3) |
+| Author / reviewer | Ruya authored; Israa reviewed | Israa authored; Ruya reviewed |
+| Files under review | Deliverables 2.1, 2.2, 2.3 and 2.4 | `03-tdd-and-test-doubles.md` |
+| Reviewer focus | Completeness of Sprint 1 retrospective and actual-hours reporting | T19 boundary case, expected UNAVAILABLE result, unchanged store and test-count consistency |
+| Concrete improvement identified | Israa identified missing working hours in Deliverable 2.4 and requested both students' estimated hours. | Ruya identified that Section 4 still said 18 scenarios after T19 was added. |
+| Author correction / commit | Ruya updated the working-hours table, replied to Israa's feedback and resolved the conversation. | Israa corrected the scenario count to 19 and updated the statement about simulated tests. |
+| Review outcome and URL | [Israa's approval](https://github.com/royaavision/staffFlow/pull/2#pullrequestreview-6318966479) — Approved | [Ruya's approval](https://github.com/royaavision/staffFlow/pull/3#pullrequestreview-6419519346) — Approved |
+| CI check/run result | 2 successful GitHub checks on PR #2 | 2 successful GitHub checks on PR #3 |
+| Merge status | Merged into `main` | Merged into `main` |
 
 **Review integrity:** Two PRs can be opened with two file groups, but the creator cannot approve their own PR. Do not invent review comments, approvals, check marks or merge times. GitHub provides the historical proof. The [Milestone 1 PR #1](https://github.com/royaavision/staffFlow/pull/1) is relevant background only.
 
@@ -64,19 +64,18 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 2. **SOLID:** before/after UML identifies separate policy, store, clock, notification and coordinator responsibilities; LSP subtype denies by typed verdict, not ad hoc exception.
 3. **State invariant:** `[2027-01-10, 2027-01-12)` is adjacent to `[2027-01-12, 2027-01-14)`, so it does not conflict. Rejected requests never save a record or notify.
 4. **Failure:** a successful store followed by failed notification returns `CONFIRMED_NOTIFICATION_FAILED` while preserving the record.
-5. **TDD:** T01–T18 are specified AAA scenarios; the episodes are simulated, with **no claim that tests ran**.
-6. **Engineering process:** show two actual peer-reviewed Sprint 1 PR links and the GitHub Actions status after they exist; until then clearly label process evidence incomplete.
-
+5. TDD: T01–T19 are specified AAA scenarios; the Red–Green–Refactor episodes are simulated, and no automated tests have been executed.
+6. Engineering process: PR #2 and PR #3 were genuinely peer-reviewed, corrected, approved and merged into main. GitHub checks passed for both pull requests.
 ## 5. Sprint 1 retrospective — Appendix C.12 (complete with real team facts)
 
 | Prompt | Current evidence-backed observation | Team-confirmation status |
 |---|---|---|
-| What went well? | Milestone 1 established a clear leave-period rule and a working CI process. In Milestone 2, we created PR #2, Israa reviewed it, we corrected the missing working hours, and 2 GitHub checks passed. | Ruya's observation; Israa's confirmation pending |
+| What went well? | Milestone 1 established a clear leave-period rule and working CI process. In Milestone 2, Ruya and Israa completed two pull requests, reviewed each other's contributions, corrected issues identified during review, and successfully merged both PRs with passing GitHub checks. | Ruya's observation; Israa's confirmation pending |
 | What was difficult? | Learning how to use GitHub Pull Requests and peer reviews was challenging. We also needed several corrections to the Markdown tables and had to estimate our actual working hours. | Ruya's observation; Israa's confirmation pending |
-| Which risk remains? | Our second Pull Request is not completed yet, PR #2 still needs follow-up review, and our final working hours are not confirmed. The TDD examples are specifications, not executed tests. | Ruya's observation; Israa's confirmation pending |
+| Which risk remains? | Both Milestone 2 pull requests have been reviewed and merged, and GitHub checks passed. The remaining risks are confirming final team working hours and ensuring the documentation is consistent. The TDD scenarios are specifications, not executed software tests. | Ruya's observation; Israa's confirmation pending |
 | What one improvement will we carry to Sprint 2? | We propose including one clear boundary-test example and expected result in every future Pull Request, followed by a genuine peer review before merging. | Proposed improvement; Israa's confirmation pending |
 | How will we know it improved? | We will check whether future Pull Requests include a clear test scenario, its expected result, and a meaningful review comment from the other teammate. | Proposed measurement; team confirmation pending |
-| Who owns the action? | Israa will prepare the second improvement Pull Request, and Ruya will review it. Both students will confirm the final retrospective and working hours. | Proposed ownership; final team confirmation pending |
+| Who owns the action? | Both students completed their Milestone 2 pull-request responsibilities. For Sprint 2, both students will include clear test expectations in their contributions and review each other's changes before merging. Both students will confirm the final retrospective and working hours. | Proposed ownership; final team confirmation pending |
 
 ### Sprint 1 feedback / lecturer feedback
 
@@ -102,8 +101,8 @@ Use the same planning **scenario** as Milestone 1 unless the team reports update
 
 - [x] Draft 2.1–2.4 design/specification documents prepared in this package.
 - [ ] Both students confirm temporary category rules and real or transparently estimated Sprint 1 hours.
-- [ ] Two **real** Sprint 1 peer PR reviews with concrete improvement and review URLs.
-- [ ] Corrections from peer reviews applied, PRs merged and hosted GitHub Actions green on the submitted revision.
+- [x] Two **real** Sprint 1 peer PR reviews with concrete improvement and review URLs.
+- [x] Corrections from peer reviews applied, PRs merged and hosted GitHub Actions green on the submitted revision.
 - [ ] Team retrospective updated with genuine observations and the chosen Sprint 2 process change.
 - [ ] Final `main` ZIP and repository URL submitted via UKH Moodle.
 
