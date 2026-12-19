@@ -1,8 +1,7 @@
 # Deliverable 2.4 — Sprint 1 review, pull-request evidence and retrospective
 
 **Team:** Ruya Hashim Muhammad and Israa Fateh Qasim.  
-**Evidence status:** Milestone 1 PR #1 was previously reviewed and merged. For Milestone 2, PR #2 and PR #3 have both received genuine peer reviews, corrections, approvals, and successful merges into `main`. GitHub checks passed for both PRs. Earlier working-hour estimates are recorded; final total hours and team confirmation are still pending. The TDD scenarios are specifications, not executed software tests.
-
+**Evidence status:** Milestone 1 PR #1 was previously reviewed and merged. For Milestone 2, PR #2 and PR #3 received genuine peer reviews, corrections, approvals, and successful merges into `main`. GitHub checks passed for both PRs. Ruya reported approximately 4 working hours, while Israa reported approximately 2 hours, excluding additional unrecorded work on PR #3. The TDD scenarios are specifications, not executed software tests.
 ## 1. Sprint goal, outcomes and workboard
 
 **Sprint 1 goal:** Specify a maintainable MVP for `checkAvailability` (read-only), `recordApprovedLeave` (state-changing), category-specific policy decisions, notification/storage/time interfaces, and test-first verification. The permitted deliverable is a **design and test specification**, not compiled Java software.
@@ -11,12 +10,12 @@
 
 | ID | Sprint 1 item | Planned proof | Current package preparation status | Actual GitHub/DoD status |
 |---|---|---|---|---|
-| S1-01 | Diagnosis and SRP/OCP/LSP | Four change pressures, four smells, before/after UML, contracts | Draft prepared in `01-smells-and-solid-model.md` | **Not Done until reviewed/merged** |
-| S1-02 | ISP/DIP and composition root | Narrow interfaces, wiring, notification-failure contract | Draft prepared in `02-interfaces-and-dip.md` | **Not Done until reviewed/merged** |
-| S1-03 | Test-first specifications | Two simulated episodes, 18 AAA cases and test doubles | Draft prepared in `03-tdd-and-test-doubles.md` | **Not Done until reviewed/merged** |
-| S1-04 | Review, evidence, retro and forecast | 2 real reviewed PRs, hours, retro notes, Sprint 2 plan | This evidence template prepared | **Not Done until genuine evidence entered** |
+| S1-01 | Diagnosis and SRP/OCP/LSP | Four change pressures, four smells, before/after UML, contracts | Completed in `01-smells-and-solid-model.md` | **Done — reviewed and merged in PR #2** |
+| S1-02 | ISP/DIP and composition root | Narrow interfaces, wiring, notification-failure contract | Completed in `02-interfaces-and-dip.md` | **Done — reviewed and merged in PR #2** |
+| S1-03 | Test-first specifications | Two simulated episodes, 19 AAA cases and test doubles | Completed in `03-tdd-and-test-doubles.md` | **Done — reviewed and merged through PR #2 and PR #3** |
+| S1-04 | Review, evidence, retro and forecast | Two reviewed PRs, hours, retrospective and Sprint 2 plan | Evidence documented; working hours partially recorded | **Partially complete — exact team hours unavailable** |
 
-**Design-first status:** The four draft files are an engineering deliverable in progress; the label "Done" is reserved for actual integration and review evidence. If the team demonstrates without programming, say **"simulated design and test-first specification"**, not "working MVP application".
+**Design-first status:** The four Milestone 2 documents have been reviewed and merged into the main branch. The deliverable consists of SOLID design models and simulated test-first specifications, including 19 AAA test cases. GitHub documentation checks passed. The exact team working hours remain partially recorded. No executable software or automated behavioural tests are claimed.
 
 ## 2. Forecast from Milestone 1 and actual-hours comparison
 
@@ -24,15 +23,15 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 
 | Capacity/accounting item | Milestone 1 provisional forecast | Self-reported estimated actual hours | Variance and explanation |
 |---|---|---|---|
-| Ruya available | 8 h | Approximately 1.5 h on earlier Milestone 2 work; later work not yet included | Final variance pending |
-| Israa available | 8 h | Approximately 2 h on earlier Milestone 2 work; later work not yet included | Final variance pending |
-| Total gross available | 16 h | At least 3.5 h (earlier work only; later work not yet included) | Final variance pending |
-| Coordination and administration | 3 h reserved | **Team to enter** | — |
-| Net planning budget | 13 h | **Team to calculate** | — |
-| Tasks planned | 10 h | **Team to enter actual task hours** | — |
-| Unallocated uncertainty buffer | 3 h reserved | **Team to report used/unused** | — |
+| Ruya available | 8 h | Approximately 3.5 h | -4.5 h against forecast |
+| Israa available | 8 h | Approximately 2 h plus unrecorded PR #3 work | Final variance unknown |
+| Total gross available | 16 h | At least 5.5 h | Exact variance unknown |
+| Coordination and administration | 3 h reserved | Not separately recorded | Not calculable |
+| Net planning budget | 13 h | Not separately recorded | Not calculable |
+| Tasks planned | 10 h | Not separately recorded | Not calculable |
+| Unallocated uncertainty buffer | 3 h reserved | Usage not recorded | Not calculable |
 
-**Fast way to complete honestly:** Each member reports the actual time they spent on Milestone 2 design, review and preparation. Enter those times, compute the combined total and say which task took more/less time than forecast. If precise historical hours were not tracked, identify entries as **retrospective estimates by the student**, not instrumented measurements. Do not silently fill the table with the 8 h proposal as actual time.
+**Capacity review:** Ruya reported approximately 3.5 hours of work, including 1.5 hours of earlier work and 2 hours of additional work. Israa previously reported approximately 2 hours, but the duration of her additional PR #3 work was not recorded. The reported team effort is therefore at least 5.5 hours. Exact team variance and task-level hours cannot be calculated reliably. For Sprint 2, the team should record working time after each session to improve capacity tracking.
 
 ## 3. Two genuine peer PR reviews — Appendix C.8 evidence record
 
