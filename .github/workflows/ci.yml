@@ -1,4 +1,4 @@
-name: StaffFlow Milestone 1 Checks
+name: StaffFlow Milestone 1 and 2 Documentation Checks
 
 on:
   push:
@@ -12,5 +12,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Verify milestone documents
+      - name: Verify milestone documentation structure
         run: bash scripts/check.sh

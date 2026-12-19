@@ -27,6 +27,7 @@ The `listApproved` result is a **defensive immutable snapshot**; the caller cann
 | Situation | Stored state afterward | Notification calls | Returned outcome |
 |---|---|---:|---|
 | Unknown employee, invalid period, past start, over category max, or overlap | Exactly original snapshot; zero new records | 0 | `UNKNOWN_EMPLOYEE`, `INVALID_PERIOD`, `REJECTED_PAST_DATE`, `REJECTED_POLICY`, or `REJECTED_CONFLICT` |
+| Known employee with an unregistered category policy | Exactly original snapshot; zero new records | 0 | `UNSUPPORTED_CATEGORY`; no default policy is selected |
 | Valid and available, save succeeds, notification succeeds | Exactly one new approved record with unique ID | 1 with expected payload | `CONFIRMED(requestId)` |
 | Valid and available, save succeeds, notification throws declared `NotificationFailure` | **Record remains approved and stored**; no rollback | **Exactly 1 attempt**, no hidden retry | `CONFIRMED_NOTIFICATION_FAILED(requestId)` |
 | Store save throws `StorageFailure` | No new approved record (fixture's atomic-save assumption) | 0 | `STORAGE_FAILED`, no confirmation ID issued to caller |
