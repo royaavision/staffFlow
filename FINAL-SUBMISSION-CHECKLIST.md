@@ -1,17 +1,18 @@
-# StaffFlow — Final checks before submitting
+# StaffFlow — Milestone 2 completion checklist
 
 **Team:** Ruya Hashim Muhammad and Israa Fateh Qasim
 
-- [x] Combined milestone design package and illustrations prepared.
-- [x] Both student names entered in README and sprint capacity table.
-- [ ] Confirm 8 hours **each** is a realistic *future Sprint 1* estimate; change if needed.
-- [ ] University IDs, if required by the instructor, supplied by the students.
-- [ ] Ruya and Israa each read and agree the scope and `[start, end)` rule.
-- [ ] GitHub repository created and the **extracted folder contents** uploaded.
-- [ ] Real pull request opened; *other student* reviews it and comments on specific design rules.
-- [ ] Real PR URL and reviewer comments entered in `docs/review/peer-review-evidence.md`.
-- [ ] GitHub Actions run passes; copy real URL or state clearly if not completed.
-- [ ] Verify whether Moodle allows **one group submission** or **individual submissions**; do not assume both are required.
-- [ ] Submit only the finalized package/repository link as required before the deadline.
+- [x] Milestone 1 package and fictional illustrations preserved.
+- [x] Milestone 2 design/specification documents 2.1–2.4 prepared; no runnable HR application claimed.
+- [x] Three real PRs recorded: [M1 #1](https://github.com/royaavision/staffFlow/pull/1), [M2 #2](https://github.com/royaavision/staffFlow/pull/2), [M2 #3](https://github.com/royaavision/staffFlow/pull/3).
+- [x] Earlier Milestone 1 document check passed on [`ee9ff49`](https://github.com/royaavision/staffFlow/actions/runs/50417503736).
+- [x] Ruya reports both students confirmed the fictional 2-day STANDARD and 4-day SENIOR demonstration caps; these are not real HR policy.
+- [x] Ruya reports both students agreed to include a boundary example and expected result in each future PR, followed by teammate review.
+- [ ] Israa confirms or corrects the remaining retrospective observations attributed to Ruya.
+- [x] Available self-reports are documented: Ruya approximately 3.5 h; Israa previously reported approximately 2 h, with additional unrecorded PR work of unknown duration. No exact total is claimed.
+- [x] Israa gave an additional genuine AAA-focused review and approval on [draft PR #4](https://github.com/royaavision/staffFlow/pull/4); confirm its eligibility for the lecturer's Sprint 1 timing if needed.
+- [ ] Review and integrate Milestone 2 corrections, then confirm the documentation workflow passes on the final `main` SHA.
+- [ ] Confirm the actual Moodle format, deadline, group/individual rules and whether university IDs are needed.
+- [ ] Rehearse the M2 design and simulated-test walkthrough; submit the requested repository/package through Moodle.
 
-**Do not mistake a passing static document check for executable HR tests or completed team review.**
+**The documentation check verifies structure only. T01–T20 have not been executed as software tests.**

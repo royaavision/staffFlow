@@ -30,7 +30,7 @@
 | **GREEN — minimal correction** | Inject `Clock`; before storage, call `clock.today()` and let `LeavePolicy.evaluate` return `DENY(PAST_START)` for start before the fixed date. Convert to `REJECTED_PAST_DATE` without saving. | Hypothetical green, not executed |
 | **REFACTOR — preserve behaviour** | Relocate time acquisition to the narrow `Clock` interface and keep policy evaluation pure. Replace direct `LocalDate.now()` calls with injection; rerun (if implemented) all past/today/future cases to guard against regressions. | Proposed refactor; no program/test run claimed |
 
-## 4. Arrange–Act–Assert (AAA) specification table — 19 scenarios
+## 4. Arrange–Act–Assert (AAA) specification table — 20 scenarios
 
 All cases are **specifications, not test execution results**. `S0` means unchanged complete store snapshot; `+LR` means exactly one new approved record, otherwise identical pre-existing records. `N=0/1` denotes calls to the injected notification spy. `E01 = STANDARD (max 2 days)`, `E02 = SENIOR (max 4 days)`. `clock = 2027-01-09` in record cases unless overridden. Seeded `LR001` means `E01 [2027-01-10, 2027-01-12)`; `LR002` means `E02 [2027-01-10, 2027-01-12)`.
 
@@ -55,30 +55,31 @@ All cases are **specifications, not test execution results**. `S0` means unchang
 | **T17** | E01, empty store; failing notification double; fixed clock Jan9 | Record E01 `[Jan10, Jan12)` | `CONFIRMED_NOTIFICATION_FAILED(id)`; +1 stored record; exactly **one attempted send**; no rollback or retry |
 | **T18** | E01, empty store; spy; deliberately failing atomic store fake | Record E01 `[Jan10, Jan12)` | `STORAGE_FAILED`; `S0`; `N=0`; no confirmation ID returned |
 | *T19* | LR001 stored for E01 [Jan10, Jan12); snapshot S0 | Query E01 [Jan10, Jan11) | UNAVAILABLE because the requested period is inside the existing leave; store S0; save=0, N=0 |
+| **T20** | E01 known as STANDARD; test policy map has no STANDARD entry; empty store `S0`; fixed clock Jan9; notification spy | Record E01 `[Jan10, Jan12)` | `UNSUPPORTED_CATEGORY`; `S0` including unchanged ID counter; `save=0`, `N=0`; no new request ID |
 
-**Additional off-by-one mutations targeted:** T03 detects incorrect inclusive-end overlap (`<=` instead of `<`), T11–T14 detect `>= max` mistaken rejection, T15–T16 detect `start <= today` mistaken rejection. T05–T06 guard invalid construction. T01–T07 and T09/T12/T14/T15/T18 assert full non-mutation, not only text output.
+**Additional off-by-one mutations targeted:** T03 detects incorrect inclusive-end overlap (`<=` instead of `<`), T11–T14 detect `>= max` mistaken rejection, T15–T16 detect `start <= today` mistaken rejection. T05–T06 guard invalid construction. T20 checks a missing category-policy registration. T01–T07 and T09/T12/T14/T15/T18/T19/T20 assert full non-mutation, not only text output.
 
 ## 5. Test double specification — dummy, stub, fake, spy/mock and fault
 
 | Double kind | Contract/fixture | Used by | What it proves / does not prove |
 |---|---|---|---|
 | **Dummy** | `UnusedAuditContext` placeholder never called in the selected operation | Optional constructor exercise only; **not required for production coordinator** | Shows unused dependency can be represented without behaviour; should be eliminated if it makes the design fat |
-| **Stub** | `FixedClock.today()` returns `2027-01-09` consistently; optional stub `LeavePolicy` returns a chosen `PolicyVerdict` for coordinator-only isolation | T08–T18, episode 2 | Makes date and policy deterministic; not evidence real calendar integration works |
-| **Fake** | `InMemoryLeaveStore` keeps immutable record snapshots; `saveApproved` inserts exactly one record or fails atomically in a test variant | T01–T18 | Tests orchestration and in-memory invariants; does not prove MySQL transactions or concurrency |
-| **Spy / Mock** | `RecordingNotificationSpy` stores send count and immutable copied `LeaveNotice` payloads | T08–T17 | Success means exactly one correct payload and rejected requests exactly zero calls; no real email delivered |
+| **Stub** | `FixedClock.today()` returns `2027-01-09` consistently; optional stub `LeavePolicy` returns a chosen `PolicyVerdict` for coordinator-only isolation | T08–T18, T20, episode 2 | Makes date and policy deterministic; not evidence real calendar integration works |
+| **Fake** | `InMemoryLeaveStore` keeps immutable record snapshots; `saveApproved` inserts exactly one record or fails atomically in a test variant | T01–T20 | Tests orchestration and in-memory invariants; does not prove MySQL transactions or concurrency |
+| **Spy / Mock** | `RecordingNotificationSpy` stores send count and immutable copied `LeaveNotice` payloads | T01–T16, T18–T20 | Success means exactly one correct payload and rejected requests exactly zero calls; no real email delivered |
 | **Fault Double** | `FailingNotificationSender` records one attempted call then throws a declared `NotificationFailure` | T17 | Verifies stored approval survives a notification failure and the caller is informed; no silent retry |
 | **Fault Double — storage** | `FailingAtomicLeaveStore` refuses `saveApproved` without changing records, throws `StorageFailure` | T18 | Verifies no notification/confirmation after save failure in the controlled fixture |
 
 ### Exact spy/mock expectations
 
 - On T08 or any confirmed accepted record with successful send: `send` called **once**, with `LeaveNotice(event=APPROVED_LEAVE_RECORDED, employeeId=E01, requestId=returnedId, startInclusive=2027-01-10, endExclusive=2027-01-12)` for T08.
-- On T02, T05, T09, T12, T14, T15, T18: `send` called **zero** times.
+- On T02, T05, T09, T12, T14, T15, T18, T19 and T20: `send` called **zero** times.
 - On T17: `send` called **once attempted**, then throws; saved `LeaveRequest` still exists; outcome is `CONFIRMED_NOTIFICATION_FAILED(id)`, not `REJECTED_*`.
 - Reset fakes/spies per test to avoid order dependence; do not share mutable fixture between cases.
 
 ## 6. Test implementation mapping (optional extension, NOT included)
 
-Were Java 17 / JUnit 5 used later, each row would become a named `@Test` with `// Arrange`, `// Act`, and `// Assert`, using an in-memory fake store and fixed clock rather than the wall clock. Mockito could verify exact notification calls or a handwritten spy could record them. **Milestone 2 allows the table and simulated Red–Green–Refactor episodes without implementing these tests.** Do not report these as 19 passing software tests.
+Were Java 17 / JUnit 5 used later, each row would become a named `@Test` with `// Arrange`, `// Act`, and `// Assert`, using an in-memory fake store and fixed clock rather than the wall clock. Mockito could verify exact notification calls or a handwritten spy could record them. **Milestone 2 allows the table and simulated Red–Green–Refactor episodes without implementing these tests.** Do not report these as 20 passing software tests.
 
 ## 7. What a real peer reviewer should check
 

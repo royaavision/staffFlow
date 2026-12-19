@@ -1,11 +1,24 @@
-# StaffFlow — SE506 Milestone 1 (Sprint 0 / Kickoff)
+# StaffFlow — SE506 Milestones 1 and 2
 
 **Full title:** StaffFlow: An Object-Oriented Human Resources Management System  
 **Module:** SE506 Object Oriented Development and Agile Practices, University of Kurdistan Hewlêr  
 **Module leader:** Dr. Polla Abdulhamid Fattah  
 **Team members:** Ruya Hashim Muhammad and Israa Fateh Qasim (two-student team, as directed in class)  
 **Project title status:** Approved by module leader (as reported by team)  
-**Deliverable status:** Milestone 1 *design-and-planning package*, not a finished application
+**Deliverable status:** Milestone 1 planning and Milestone 2 SOLID/TDD design specifications. There is no implemented HR application or executed behavioural test suite.
+
+## Current Milestone 2 package
+
+| Deliverable | Document |
+|---|---|
+| 2.1 Smells, SRP/OCP/LSP and before/after UML | [01-smells-and-solid-model.md](docs/milestone-2/01-smells-and-solid-model.md) |
+| 2.2 ISP/DIP, failure contract and composition root | [02-interfaces-and-dip.md](docs/milestone-2/02-interfaces-and-dip.md) |
+| 2.3 Two simulated TDD episodes, 20 AAA specifications and doubles | [03-tdd-and-test-doubles.md](docs/milestone-2/03-tdd-and-test-doubles.md) |
+| 2.4 Workboard, actual-hours estimates, PR evidence and retrospective | [04-sprint-1-retrospective.md](docs/milestone-2/04-sprint-1-retrospective.md) |
+
+The fixture uses fictional E01/E02 employees and half-open date periods: `[2027-01-10, 2027-01-12)` covers Jan 10 and 11. Availability is read-only. Ruya reports both students confirmed the STANDARD 2-day and SENIOR 4-day recording caps as fictional teaching assumptions, not real HR policy. [PR #2](https://github.com/royaavision/staffFlow/pull/2) and [PR #3](https://github.com/royaavision/staffFlow/pull/3) contain real reviews and merges; Deliverable 2.4 explains the review-rubric limitation. The [last hosted run on current main](https://github.com/royaavision/staffFlow/actions/runs/50417503736) passed the earlier Milestone 1-only document gate. New edits require a new run on their final SHA.
+
+## Milestone 1 archive — five kickoff deliverables
 
 ## Fast navigation — the five required deliverables
 
@@ -17,7 +30,7 @@
 | 1.4 Three wireframes, capacity-aware Sprint 1 plan | [04-wireframes-and-plan.md](docs/milestone-1/04-wireframes-and-plan.md) |
 | 1.5 Definition of Done, team agreement, Kanban, PR/CI policy | [05-team-agreements-and-dod.md](docs/milestone-1/05-team-agreements-and-dod.md) |
 
-**Reviewer evidence:** [peer-review-evidence.md](docs/review/peer-review-evidence.md) — **awaiting actual teammate review**. Never treat the template as a completed review.  
+**Reviewer evidence:** [peer-review-evidence.md](docs/review/peer-review-evidence.md) records the actual Milestone 1 [PR #1](https://github.com/royaavision/staffFlow/pull/1) review.
 **Integration explanation:** [how the two students' work was unified](docs/team-design-alignment.md).  
 **Visual wireframes:** [three shared designs](docs/figures/).  
 **Quick learning and presentation guide:** [RUYA-READ-ME-FIRST.md](RUYA-READ-ME-FIRST.md).
@@ -36,16 +49,14 @@ From a terminal in this repository:
 bash scripts/check.sh
 ```
 
-This runs static checks on the required Markdown documents, UML, scenarios, wireframes, and key sections. GitHub Actions repeats the same check on push/pull requests. **Static checks verify presence and internal structure, not the correctness of OOP design, the realism of team capacity, or the existence of a genuine review.**
+This runs static structure checks for both milestones. GitHub Actions repeats them on push and pull requests. **These checks do not verify OOP quality, real peer review, or application behaviour.** The 20 AAA cases are specifications, not 20 passing software tests.
 
-## Submission instructions
+## Submission and remaining team decisions
 
-1. The team names are entered. Add university IDs if Moodle requires them, and confirm actual planned hours in Deliverable 1.4; never invent them.
-2. Agree on the HR policy and initial diagram together; adjust documents consistently if the lecturer clarified any requirement.
-3. Create a team GitHub repository, upload/commit this folder's contents, and add your teammate as a collaborator.
-4. One student opens a real **pull request** with a small change; the other examines the diff and leaves a **substantive review comment**. Capture the PR URL, reviewer, notes and check result in [peer-review-evidence.md](docs/review/peer-review-evidence.md).
-5. Confirm GitHub Actions succeeds on the submitted revision; add its URL if available.
-6. Submit the **actual repository link** and the milestone package through Moodle before the deadline. **This ZIP alone is not evidence that steps 3–6 occurred.**
+1. Ruya reports both students agreed to the boundary-example PR practice for Sprint 2. Israa should confirm or correct the other retrospective observations, and both should check provisional Sprint 2 availability. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
+2. [Draft PR #4](https://github.com/royaavision/staffFlow/pull/4) contains Israa's genuine AAA-focused review, the T20 correction and her approval. Whether it falls within the lecturer's Sprint 1 timing still needs checking.
+3. After reviewed changes are merged, confirm GitHub Actions passes on the final `main` SHA. A prior green run does not cover later edits.
+4. Check the actual Moodle format, group/individual requirement, deadline and whether university IDs are required; submit only as instructed by the lecturer.
 
 ## Team details — to complete before submission
 
@@ -61,4 +72,4 @@ Prepared against the five user-provided screenshots of the **SE506 Project Miles
 
 ## Final team package
 
-The consolidated Word report `StaffFlow-Milestone1-Combined.docx` presents the same five milestone deliverables in one readable document. The Markdown files in this repository remain the editable source of truth. No actual GitHub PR, teammate approval or hosted CI result is claimed by this downloaded copy.
+The consolidated Word report `StaffFlow-Milestone1-Combined.docx` is a historical Milestone 1 package. The milestone Markdown files and linked GitHub history show the current design and evidence.
