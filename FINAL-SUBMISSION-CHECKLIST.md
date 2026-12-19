@@ -8,10 +8,11 @@
 - [x] Earlier Milestone 1 document check passed on [`ee9ff49`](https://github.com/royaavision/staffFlow/actions/runs/50417503736).
 - [x] Ruya reports both students confirmed the fictional 2-day STANDARD and 4-day SENIOR demonstration caps; these are not real HR policy.
 - [x] Ruya reports both students agreed to include a boundary example and expected result in each future PR, followed by teammate review.
-- [ ] Israa confirms or corrects the remaining retrospective observations attributed to Ruya.
+- [x] Ruya reports that Israa confirmed the remaining Sprint 1 retrospective observations. This confirmation was reported in conversation; no separate GitHub review is claimed.
+- [x] Ruya reports both students confirmed a Sprint 2 planning estimate of 8 available hours each; this is a future estimate, not measured Sprint 1 time.
 - [x] Available self-reports are documented: Ruya approximately 3.5 h; Israa previously reported approximately 2 h, with additional unrecorded PR work of unknown duration. No exact total is claimed.
-- [x] Israa gave an additional genuine AAA-focused review and approval on [draft PR #4](https://github.com/royaavision/staffFlow/pull/4); confirm its eligibility for the lecturer's Sprint 1 timing if needed.
-- [ ] Review and integrate Milestone 2 corrections, then confirm the documentation workflow passes on the final `main` SHA.
+- [x] Israa gave an additional genuine AAA-focused review and approval on [PR #4](https://github.com/royaavision/staffFlow/pull/4); its eligibility for the lecturer's Sprint 1 timing remains uncertain.
+- [x] Milestone 2 corrections were reviewed and merged in PR #4; the [documentation workflow passed](https://github.com/royaavision/staffFlow/actions/runs/50530177430) on the merged `main` commit [`bed4950`](https://github.com/royaavision/staffFlow/commit/bed495011fd624931d1f71c693584e828775a5f1).
 - [ ] Confirm the actual Moodle format, deadline, group/individual rules and whether university IDs are needed.
 - [ ] Rehearse the M2 design and simulated-test walkthrough; submit the requested repository/package through Moodle.
 
