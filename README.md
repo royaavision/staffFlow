@@ -53,7 +53,7 @@ This runs static structure checks for both milestones. GitHub Actions repeats th
 
 ## Submission and remaining team decisions
 
-1. Ruya reports both students agreed to the boundary-example PR practice for Sprint 2 and Israa confirmed the remaining retrospective observations. Both should check provisional Sprint 2 availability. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
+1. Ruya reports both students agreed to the boundary-example PR practice for Sprint 2, Israa confirmed the remaining retrospective observations, and both confirmed an 8-hour-per-student Sprint 2 planning estimate. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
 2. [Merged PR #4](https://github.com/royaavision/staffFlow/pull/4) contains Israa's genuine AAA-focused review, the T20 correction and her approval. Whether it falls within the lecturer's Sprint 1 timing still needs checking.
 3. GitHub Actions [passed on merge commit `bed4950`](https://github.com/royaavision/staffFlow/actions/runs/50530177430). Check it again on the final `main` SHA if later edits are merged.
 4. Check the actual Moodle format, group/individual requirement, deadline and whether university IDs are required; submit only as instructed by the lecturer.

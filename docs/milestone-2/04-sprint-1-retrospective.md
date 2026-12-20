@@ -84,7 +84,7 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 
 ## 6. Sprint 2 forecast — provisional, capacity-aware
 
-Use the same planning **scenario** as Milestone 1 unless the team reports updated availability. **Provisional gross capacity:** 8 h Ruya + 8 h Israa = 16 h. Coordination/admin reserve: 3 h (18.75%), net budget 13 h. Planned Sprint 2 tasks 10 h, uncertainty buffer 3 h. These are planning numbers, not measured team availability.
+Ruya reports both students confirmed the Sprint 2 planning estimate of **8 available hours each**, using the same capacity scenario as Milestone 1. **Planned gross capacity:** 8 h Ruya + 8 h Israa = 16 h. Coordination/admin reserve: 3 h (18.75%), net budget 13 h. Planned Sprint 2 tasks 10 h, uncertainty buffer 3 h. These are forward-looking estimates, not measured Sprint 1 attendance or actual Sprint 2 working time.
 
 | Task / thin-slice forecast | Suggested lead | Proposed effort | Exit criterion |
 |---|---|---:|---|
@@ -107,7 +107,7 @@ Use the same planning **scenario** as Milestone 1 unless the team reports update
 - [x] PR #2, PR #3 and PR #4 corrections applied and merged. The hosted [documentation check passed](https://github.com/royaavision/staffFlow/actions/runs/50530177430) on PR #4's merge commit [`bed4950`](https://github.com/royaavision/staffFlow/commit/bed495011fd624931d1f71c693584e828775a5f1). Any later correction needs its own check on its final revision.
 - [x] Ruya reports both students agreed to the Sprint 2 process change: one boundary example and expected result in each PR, with teammate review.
 - [x] Ruya reports Israa confirmed the remaining retrospective observations; no separate written confirmation is claimed.
-- [ ] Both students confirm or revise the provisional Sprint 2 availability (8 h each).
+- [x] Ruya reports both students confirmed the Sprint 2 planning estimate of 8 available hours each; actual work remains to be recorded.
 - [ ] Final `main` ZIP and repository URL submitted via UKH Moodle.
 
 The unchecked boxes are **human/process completion steps**, not silently satisfied by this draft.
