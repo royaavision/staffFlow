@@ -53,8 +53,8 @@ This runs static structure checks for both milestones. GitHub Actions repeats th
 
 ## Submission and remaining team decisions
 
-1. Ruya and Israa confirm or revise the retrospective action and provisional Sprint 2 availability. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
-2. Obtain a genuine teammate review focused on a SOLID contract or AAA completeness to address the PR #2 rubric risk; record the actual link and correction.
+1. Ruya reports both students agreed to the boundary-example PR practice for Sprint 2. Israa should confirm or correct the other retrospective observations, and both should check provisional Sprint 2 availability. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
+2. [Draft PR #4](https://github.com/royaavision/staffFlow/pull/4) contains Israa's genuine AAA-focused review, the T20 correction and her approval. Whether it falls within the lecturer's Sprint 1 timing still needs checking.
 3. After reviewed changes are merged, confirm GitHub Actions passes on the final `main` SHA. A prior green run does not cover later edits.
 4. Check the actual Moodle format, group/individual requirement, deadline and whether university IDs are required; submit only as instructed by the lecturer.
 

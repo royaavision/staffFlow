@@ -74,9 +74,9 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 | What went well? | Milestone 1 established a clear leave-period rule and working CI process. In Milestone 2, Ruya and Israa completed two pull requests, reviewed each other's contributions, corrected issues identified during review, and successfully merged both PRs with passing GitHub checks. | Ruya's observation; Israa's confirmation pending |
 | What was difficult? | Learning how to use GitHub Pull Requests and peer reviews was challenging. We also needed several corrections to the Markdown tables and had to estimate our actual working hours. | Ruya's observation; Israa's confirmation pending |
 | Which risk remains? | The earlier Milestone 2 pull requests were reviewed and merged with passing documentation checks. Exact team working time cannot be reconstructed from missing logs; the documented estimates and unknown additional effort must remain clearly labelled. The TDD scenarios are specifications, not executed software tests. | Ruya's observation; Israa's confirmation pending |
-| What one improvement will we carry to Sprint 2? | We propose including one clear boundary-test example and expected result in every future Pull Request, followed by a genuine peer review before merging. | Proposed improvement; Israa's confirmation pending |
-| How will we know it improved? | We will check whether future Pull Requests include a clear test scenario, its expected result, and a meaningful review comment from the other teammate. | Proposed measurement; team confirmation pending |
-| Who owns the action? | Both students completed their earlier Milestone 2 pull-request responsibilities. For Sprint 2, both students would include clear test expectations in their contributions and review each other's changes before merging. Both students should confirm the final retrospective; no exact hours should be invented. | Proposed ownership; final team confirmation pending |
+| What one improvement will we carry to Sprint 2? | Include one clear boundary-test example and expected result in every future Pull Request, followed by a genuine peer review before merging. | Ruya reports both students agreed to this process change. |
+| How will we know it improved? | Check whether future Pull Requests include a clear test scenario, its expected result, and a meaningful review comment from the other teammate. | Measurement for the agreed action; future evidence not yet available. |
+| Who owns the action? | Both students will include clear test expectations in their contributions and review each other's changes before merging. No exact Sprint 1 hours should be invented. | Ruya reports both students agreed to the process change; Israa's confirmation of the other retrospective observations is not recorded. |
 
 ### Sprint 1 feedback / lecturer feedback
 
@@ -105,7 +105,8 @@ Use the same planning **scenario** as Milestone 1 unless the team reports update
 - [x] Available Sprint 1 self-reports are recorded transparently: Ruya approximately 3.5 h; Israa's earlier estimate approximately 2 h plus additional PR work of unknown duration. The exact team total cannot be confirmed from logs and is not claimed.
 - [x] Two **real** Sprint 1 peer PR reviews with concrete improvements and review URLs; PR #2's fit with the SOLID/AAA-focused rubric remains unresolved as noted above.
 - [x] PR #2 and PR #3 corrections applied, merged, and hosted documentation checks green on the historical `main` revision [`ee9ff49`](https://github.com/royaavision/staffFlow/actions/runs/50417503736). Any later correction needs its own check on its final revision.
-- [ ] Team retrospective updated with genuine observations and the chosen Sprint 2 process change.
+- [x] Ruya reports both students agreed to the Sprint 2 process change: one boundary example and expected result in each PR, with teammate review.
+- [ ] Israa confirms or corrects the remaining retrospective observations attributed to Ruya.
 - [ ] Final `main` ZIP and repository URL submitted via UKH Moodle.
 
-The unchecked boxes are **mandatory human/process completion steps**, not silently satisfied by this draft.
+The unchecked boxes are **human/process completion steps**, not silently satisfied by this draft.
