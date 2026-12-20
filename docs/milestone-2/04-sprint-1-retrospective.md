@@ -1,7 +1,7 @@
 # Deliverable 2.4 — Sprint 1 review, pull-request evidence and retrospective
 
 **Team:** Ruya Hashim Muhammad and Israa Fateh Qasim.  
-**Evidence status:** Milestone 1 PR #1 was previously reviewed and merged. For Milestone 2, PR #2 and PR #3 received genuine peer reviews, corrections, approvals, and successful merges into `main`. GitHub checks passed for both PRs. Ruya reported approximately 4 working hours, while Israa reported approximately 2 hours, excluding additional unrecorded work on PR #3. The TDD scenarios are specifications, not executed software tests.
+**Evidence status:** Milestone 1 PR #1 was previously reviewed and merged. For Milestone 2, PR #2 and PR #3 received genuine peer reviews, corrections, approvals, and successful merges into `main`. GitHub documentation checks passed for both PRs. Ruya reported approximately 3.5 working hours, while Israa reported approximately 2 hours plus additional PR #3 work of unknown duration. The TDD scenarios are specifications, not executed software tests.
 ## 1. Sprint goal, outcomes and workboard
 
 **Sprint 1 goal:** Specify a maintainable MVP for `checkAvailability` (read-only), `recordApprovedLeave` (state-changing), category-specific policy decisions, notification/storage/time interfaces, and test-first verification. The permitted deliverable is a **design and test specification**, not compiled Java software.
@@ -19,7 +19,7 @@
 
 ## 2. Forecast from Milestone 1 and actual-hours comparison
 
-Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hours**, 3 hours coordination/admin reserve (18.75%), 13 net planning hours, 10 selected work hours, and 3 unallocated uncertainty-buffer hours. Those were marked **provisional**, not measured attendance or confirmed actual Sprint 1 hours. No real time logs were provided for Sprint 1; claiming numeric actuals would be fabricated.
+Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hours**, 3 hours coordination/admin reserve (18.75%), 13 net planning hours, 10 selected work hours, and 3 unallocated uncertainty-buffer hours. Those were marked **provisional**, not measured attendance or confirmed actual Sprint 1 hours. Formal time logs were not maintained during Sprint 1. The actual hours reported below are self-reported estimates, and any unrecorded working hours remain unknown.
 
 | Capacity/accounting item | Milestone 1 provisional forecast | Self-reported estimated actual hours | Variance and explanation |
 |---|---|---|---|
@@ -50,6 +50,8 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 | Merge status | Merged into `main` | Merged into `main` |
 
 **Review integrity:** Two PRs can be opened with two file groups, but the creator cannot approve their own PR. Do not invent review comments, approvals, check marks or merge times. GitHub provides the historical proof. The [Milestone 1 PR #1](https://github.com/royaavision/staffFlow/pull/1) is relevant background only.
+
+**Rubric limitation:** Israa's genuine PR #2 review identified missing actual-hours evidence in Deliverable 2.4; its recorded comment did not explicitly assess a SOLID contract or AAA completeness. Ruya's PR #3 review assessed T19's boundary result and unchanged state. Whether PR #2 meets the narrower review-focus criterion needs lecturer clarification or an additional genuine teammate review of a focused SOLID/AAA correction. The approvals and merges are real, but they do not by themselves settle that criterion.
 
 ### Ready-to-use review checklist (not a performed review)
 
@@ -100,8 +102,8 @@ Use the same planning **scenario** as Milestone 1 unless the team reports update
 
 - [x] Draft 2.1–2.4 design/specification documents prepared in this package.
 - [ ] Both students confirm temporary category rules and real or transparently estimated Sprint 1 hours.
-- [x] Two **real** Sprint 1 peer PR reviews with concrete improvement and review URLs.
-- [x] Corrections from peer reviews applied, PRs merged and hosted GitHub Actions green on the submitted revision.
+- [x] Two **real** Sprint 1 peer PR reviews with concrete improvements and review URLs; PR #2's fit with the SOLID/AAA-focused rubric remains unresolved as noted above.
+- [x] PR #2 and PR #3 corrections applied, merged, and hosted documentation checks green on the historical `main` revision [`ee9ff49`](https://github.com/royaavision/staffFlow/actions/runs/50417503736). Any later correction needs its own check on its final revision.
 - [ ] Team retrospective updated with genuine observations and the chosen Sprint 2 process change.
 - [ ] Final `main` ZIP and repository URL submitted via UKH Moodle.
 
