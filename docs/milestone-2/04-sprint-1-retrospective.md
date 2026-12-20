@@ -12,10 +12,10 @@
 |---|---|---|---|---|
 | S1-01 | Diagnosis and SRP/OCP/LSP | Four change pressures, four smells, before/after UML, contracts | Completed in `01-smells-and-solid-model.md` | **Done — reviewed and merged in PR #2** |
 | S1-02 | ISP/DIP and composition root | Narrow interfaces, wiring, notification-failure contract | Completed in `02-interfaces-and-dip.md` | **Done — reviewed and merged in PR #2** |
-| S1-03 | Test-first specifications | Two simulated episodes, 19 AAA cases and test doubles | Completed in `03-tdd-and-test-doubles.md` | **Done — reviewed and merged through PR #2 and PR #3** |
+| S1-03 | Test-first specifications | Two simulated episodes, 19 original AAA cases and test doubles | Original 19 cases reviewed and merged in PR #2 and PR #3; T20 proposed in PR #4 | **Original specification Done; T20 correction awaiting PR #4 re-review and merge** |
 | S1-04 | Review, evidence, retro and forecast | Two reviewed PRs, hours, retrospective and Sprint 2 plan | Evidence documented; working hours partially recorded | **Partially complete — exact team hours unavailable** |
 
-**Design-first status:** The four Milestone 2 documents have been reviewed and merged into the main branch. The deliverable consists of SOLID design models and simulated test-first specifications, including 19 AAA test cases. GitHub documentation checks passed. The exact team working hours remain partially recorded. No executable software or automated behavioural tests are claimed.
+**Design-first status:** The original four Milestone 2 documents were reviewed and merged into `main`. This correction branch specifies 20 AAA cases, including T20 added in response to Israa's PR #4 review; it is not yet merged. The historical GitHub documentation checks passed, while this branch requires its own checks after correction. Exact team working hours remain partially recorded. No executable software or automated behavioural tests are claimed.
 
 ## 2. Forecast from Milestone 1 and actual-hours comparison
 
@@ -51,7 +51,7 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 
 **Review integrity:** Two PRs can be opened with two file groups, but the creator cannot approve their own PR. Do not invent review comments, approvals, check marks or merge times. GitHub provides the historical proof. The [Milestone 1 PR #1](https://github.com/royaavision/staffFlow/pull/1) is relevant background only.
 
-**Rubric limitation:** Israa's genuine PR #2 review identified missing actual-hours evidence in Deliverable 2.4; its recorded comment did not explicitly assess a SOLID contract or AAA completeness. Ruya's PR #3 review assessed T19's boundary result and unchanged state. Whether PR #2 meets the narrower review-focus criterion needs lecturer clarification or an additional genuine teammate review of a focused SOLID/AAA correction. The approvals and merges are real, but they do not by themselves settle that criterion.
+**Rubric limitation and current correction:** Israa's genuine PR #2 review identified missing actual-hours evidence in Deliverable 2.4; its recorded comment did not explicitly assess a SOLID contract or AAA completeness. Ruya's PR #3 review assessed T19's boundary result and unchanged state. On [draft PR #4](https://github.com/royaavision/staffFlow/pull/4), [Israa identified the missing AAA case for `UNSUPPORTED_CATEGORY`](https://github.com/royaavision/staffFlow/pull/4#discussion_r4989046511). T20 is the proposed correction. Israa must genuinely check the response and submit her final review decision; the PR has not been merged. The earlier PR #2 review itself does not retroactively change focus.
 
 ### Ready-to-use review checklist (not a performed review)
 
@@ -65,7 +65,7 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 2. **SOLID:** before/after UML identifies separate policy, store, clock, notification and coordinator responsibilities; LSP subtype denies by typed verdict, not ad hoc exception.
 3. **State invariant:** `[2027-01-10, 2027-01-12)` is adjacent to `[2027-01-12, 2027-01-14)`, so it does not conflict. Rejected requests never save a record or notify.
 4. **Failure:** a successful store followed by failed notification returns `CONFIRMED_NOTIFICATION_FAILED` while preserving the record.
-5. TDD: T01–T19 are specified AAA scenarios; the Red–Green–Refactor episodes are simulated, and no automated tests have been executed.
+5. TDD: T01–T19 were the merged AAA scenarios; T20 is proposed in PR #4 after peer feedback. The Red–Green–Refactor episodes are simulated, and no automated tests have been executed.
 6. Engineering process: PR #2 and PR #3 were genuinely peer-reviewed, corrected, approved and merged into main. GitHub checks passed for both pull requests.
 ## 5. Sprint 1 retrospective — Appendix C.12 (complete with real team facts)
 

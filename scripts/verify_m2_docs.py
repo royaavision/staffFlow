@@ -10,7 +10,7 @@ M2 = ROOT / "docs" / "milestone-2"
 REQUIRED = {
     "01-smells-and-solid-model.md": ("change pressures", "structural code smells", "Before UML", "After UML", "SRP", "OCP", "LSP", "Preconditions", "Postconditions", "Invariants"),
     "02-interfaces-and-dip.md": ("NotificationSender", "Clock", "LeaveStore", "fat interface", "Composition root", "constructor-injected", "UNSUPPORTED_CATEGORY", "CONFIRMED_NOTIFICATION_FAILED", "STORAGE_FAILED"),
-    "03-tdd-and-test-doubles.md": ("episode 1", "episode 2", "Arrange", "Act", "Assert", "Dummy", "Stub", "Fake", "Spy", "Fault Double", "19 scenarios"),
+    "03-tdd-and-test-doubles.md": ("episode 1", "episode 2", "Arrange", "Act", "Assert", "Dummy", "Stub", "Fake", "Spy", "Fault Double", "20 scenarios"),
     "04-sprint-1-retrospective.md": ("Workboard", "actual-hours comparison", "PR #2", "PR #3", "retrospective", "Sprint 2 forecast", "Rubric limitation"),
 }
 
@@ -41,9 +41,9 @@ if "```mermaid" not in texts.get("02-interfaces-and-dip.md", ""):
 
 tests = texts.get("03-tdd-and-test-doubles.md", "")
 ids = re.findall(r"^\|\s*\*{1,2}(T\d{2})\*{1,2}\s*\|", tests, re.MULTILINE)
-expected = [f"T{i:02d}" for i in range(1, 20)]
+expected = [f"T{i:02d}" for i in range(1, 21)]
 if ids != expected:
-    problems.append(f"AAA table must contain T01–T19 once in order; found {ids}")
+    problems.append(f"AAA table must contain T01–T20 once in order; found {ids}")
 for stage in ("RED", "GREEN", "REFACTOR"):
     if len(re.findall(rf"^\| \*\*{stage}", tests, re.MULTILINE)) < 2:
         problems.append(f"Two simulated {stage} rows required")
@@ -60,5 +60,5 @@ if problems:
     sys.exit(1)
 
 print("PASS: four Milestone 2 documents and core sections found")
-print("PASS: two diagrams, two simulated TDD episodes and T01–T19 table found")
+print("PASS: two diagrams, two simulated TDD episodes and T01–T20 table found")
 print("NOTE: this does NOT verify academic quality, real peer review, or software behaviour")

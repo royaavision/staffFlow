@@ -13,4 +13,4 @@
 - [ ] Confirm the actual Moodle format, deadline, group/individual rules and whether university IDs are needed.
 - [ ] Rehearse the M2 design and simulated-test walkthrough; submit the requested repository/package through Moodle.
 
-**The documentation check verifies structure only. T01–T19 have not been executed as software tests.**
+**The documentation check verifies structure only. T01–T20 have not been executed as software tests.**

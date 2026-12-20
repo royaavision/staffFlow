@@ -13,7 +13,7 @@
 |---|---|
 | 2.1 Smells, SRP/OCP/LSP and before/after UML | [01-smells-and-solid-model.md](docs/milestone-2/01-smells-and-solid-model.md) |
 | 2.2 ISP/DIP, failure contract and composition root | [02-interfaces-and-dip.md](docs/milestone-2/02-interfaces-and-dip.md) |
-| 2.3 Two simulated TDD episodes, 19 AAA specifications and doubles | [03-tdd-and-test-doubles.md](docs/milestone-2/03-tdd-and-test-doubles.md) |
+| 2.3 Two simulated TDD episodes, 20 AAA specifications and doubles | [03-tdd-and-test-doubles.md](docs/milestone-2/03-tdd-and-test-doubles.md) |
 | 2.4 Workboard, actual-hours estimates, PR evidence and retrospective | [04-sprint-1-retrospective.md](docs/milestone-2/04-sprint-1-retrospective.md) |
 
 The fixture uses fictional E01/E02 employees and half-open date periods: `[2027-01-10, 2027-01-12)` covers Jan 10 and 11. Availability is read-only. The proposed STANDARD 2-day and SENIOR 4-day recording caps are demonstration assumptions awaiting team confirmation. [PR #2](https://github.com/royaavision/staffFlow/pull/2) and [PR #3](https://github.com/royaavision/staffFlow/pull/3) contain real reviews and merges; Deliverable 2.4 explains the review-rubric limitation. The [last hosted run on current main](https://github.com/royaavision/staffFlow/actions/runs/50417503736) passed the earlier Milestone 1-only document gate. New edits require a new run on their final SHA.
@@ -49,7 +49,7 @@ From a terminal in this repository:
 bash scripts/check.sh
 ```
 
-This runs static structure checks for both milestones. GitHub Actions repeats them on push and pull requests. **These checks do not verify OOP quality, real peer review, or application behaviour.** The 19 AAA cases are specifications, not 19 passing software tests.
+This runs static structure checks for both milestones. GitHub Actions repeats them on push and pull requests. **These checks do not verify OOP quality, real peer review, or application behaviour.** The 20 AAA cases are specifications, not 20 passing software tests.
 
 ## Submission and remaining team decisions
 
