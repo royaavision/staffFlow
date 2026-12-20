@@ -12,10 +12,10 @@
 |---|---|---|---|---|
 | S1-01 | Diagnosis and SRP/OCP/LSP | Four change pressures, four smells, before/after UML, contracts | Completed in `01-smells-and-solid-model.md` | **Done — reviewed and merged in PR #2** |
 | S1-02 | ISP/DIP and composition root | Narrow interfaces, wiring, notification-failure contract | Completed in `02-interfaces-and-dip.md` | **Done — reviewed and merged in PR #2** |
-| S1-03 | Test-first specifications | Two simulated episodes, 19 original AAA cases and test doubles | Original 19 cases reviewed and merged in PR #2 and PR #3; T20 reviewed and approved in draft PR #4 | **Original specification Done; T20 correction approved but not yet merged** |
+| S1-03 | Test-first specifications | Two simulated episodes, 19 original AAA cases and test doubles | Original 19 cases reviewed and merged in PR #2 and PR #3; T20 reviewed and merged in PR #4 | **Done — 20 simulated AAA cases documented** |
 | S1-04 | Review, evidence, retro and forecast | Two reviewed PRs, hours, retrospective and Sprint 2 plan | Evidence documented; working hours partially recorded | **Partially complete — exact team hours unavailable** |
 
-**Design-first status:** The original four Milestone 2 documents were reviewed and merged into `main`. This correction branch specifies 20 AAA cases, including T20 added in response to Israa's PR #4 review; it is not yet merged. Documentation checks passed on the T20 correction commit [`aa801e9`](https://github.com/royaavision/staffFlow/actions/runs/50518373175). Exact team working hours remain partially recorded. No executable software or automated behavioural tests are claimed.
+**Design-first status:** The original four Milestone 2 documents were reviewed and merged into `main`. PR #4 added T20 in response to Israa's review and was subsequently merged, bringing the specification to 20 AAA cases. The [documentation check passed](https://github.com/royaavision/staffFlow/actions/runs/50530177430) on merge commit [`bed4950`](https://github.com/royaavision/staffFlow/commit/bed495011fd624931d1f71c693584e828775a5f1). Exact team working hours remain partially recorded. No executable software or automated behavioural tests are claimed.
 
 ## 2. Forecast from Milestone 1 and actual-hours comparison
 
@@ -51,7 +51,7 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 
 **Review integrity:** Two PRs can be opened with two file groups, but the creator cannot approve their own PR. Do not invent review comments, approvals, check marks or merge times. GitHub provides the historical proof. The [Milestone 1 PR #1](https://github.com/royaavision/staffFlow/pull/1) is relevant background only.
 
-**Rubric limitation and current correction:** Israa's genuine PR #2 review identified missing actual-hours evidence in Deliverable 2.4; its recorded comment did not explicitly assess a SOLID contract or AAA completeness. Ruya's PR #3 review assessed T19's boundary result and unchanged state. On [draft PR #4](https://github.com/royaavision/staffFlow/pull/4), [Israa identified the missing AAA case for `UNSUPPORTED_CATEGORY`](https://github.com/royaavision/staffFlow/pull/4#discussion_r4989046511). T20 addressed that finding, and [Israa approved the corrected commit](https://github.com/royaavision/staffFlow/pull/4#pullrequestreview-6425607311). PR #4 remains unmerged. This is a genuine additional AAA-focused review; the earlier PR #2 review itself does not retroactively change focus, and whether PR #4 counts within the lecturer's Sprint 1 timing requires confirmation.
+**Rubric limitation and correction:** Israa's genuine PR #2 review identified missing actual-hours evidence in Deliverable 2.4; its recorded comment did not explicitly assess a SOLID contract or AAA completeness. Ruya's PR #3 review assessed T19's boundary result and unchanged state. On [PR #4](https://github.com/royaavision/staffFlow/pull/4), [Israa identified the missing AAA case for `UNSUPPORTED_CATEGORY`](https://github.com/royaavision/staffFlow/pull/4#discussion_r4989046511). T20 addressed that finding, [Israa approved the corrected commit](https://github.com/royaavision/staffFlow/pull/4#pullrequestreview-6425607311), and PR #4 was merged. This is a genuine additional AAA-focused review; the earlier PR #2 review itself does not retroactively change focus, and whether PR #4 counts within the lecturer's Sprint 1 timing requires confirmation.
 
 ### Ready-to-use review checklist (not a performed review)
 
@@ -65,18 +65,18 @@ Milestone 1 proposed **8 available person-hours for Ruya + 8 for Israa = 16 hour
 2. **SOLID:** before/after UML identifies separate policy, store, clock, notification and coordinator responsibilities; LSP subtype denies by typed verdict, not ad hoc exception.
 3. **State invariant:** `[2027-01-10, 2027-01-12)` is adjacent to `[2027-01-12, 2027-01-14)`, so it does not conflict. Rejected requests never save a record or notify.
 4. **Failure:** a successful store followed by failed notification returns `CONFIRMED_NOTIFICATION_FAILED` while preserving the record.
-5. TDD: T01–T19 were the merged AAA scenarios; T20 is proposed in PR #4 after peer feedback. The Red–Green–Refactor episodes are simulated, and no automated tests have been executed.
-6. Engineering process: PR #2 and PR #3 were genuinely peer-reviewed, corrected, approved and merged into main. GitHub checks passed for both pull requests.
+5. TDD: T01–T20 are merged AAA specifications, including T20 added after peer feedback. The Red–Green–Refactor episodes are simulated, and no automated tests have been executed.
+6. Engineering process: PR #2, PR #3 and PR #4 were genuinely peer-reviewed, corrected, approved and merged into main. GitHub documentation checks passed after the PR #4 merge.
 ## 5. Sprint 1 retrospective — Appendix C.12 (complete with real team facts)
 
 | Prompt | Current evidence-backed observation | Team-confirmation status |
 |---|---|---|
-| What went well? | Milestone 1 established a clear leave-period rule and working CI process. In Milestone 2, Ruya and Israa completed two pull requests, reviewed each other's contributions, corrected issues identified during review, and successfully merged both PRs with passing GitHub checks. | Ruya's observation; Israa's confirmation pending |
-| What was difficult? | Learning how to use GitHub Pull Requests and peer reviews was challenging. We also needed several corrections to the Markdown tables and had to estimate our actual working hours. | Ruya's observation; Israa's confirmation pending |
-| Which risk remains? | The earlier Milestone 2 pull requests were reviewed and merged with passing documentation checks. Exact team working time cannot be reconstructed from missing logs; the documented estimates and unknown additional effort must remain clearly labelled. The TDD scenarios are specifications, not executed software tests. | Ruya's observation; Israa's confirmation pending |
+| What went well? | Milestone 1 established a clear leave-period rule and working CI process. In Milestone 2, Ruya and Israa completed two pull requests, reviewed each other's contributions, corrected issues identified during review, and successfully merged both PRs with passing GitHub checks. | Ruya reports Israa confirmed this observation; no separate written confirmation is claimed. |
+| What was difficult? | Learning how to use GitHub Pull Requests and peer reviews was challenging. We also needed several corrections to the Markdown tables and had to estimate our actual working hours. | Ruya reports Israa confirmed this observation; no separate written confirmation is claimed. |
+| Which risk remains? | The earlier Milestone 2 pull requests were reviewed and merged with passing documentation checks. Exact team working time cannot be reconstructed from missing logs; the documented estimates and unknown additional effort must remain clearly labelled. The TDD scenarios are specifications, not executed software tests. | Ruya reports Israa confirmed this observation; no separate written confirmation is claimed. |
 | What one improvement will we carry to Sprint 2? | Include one clear boundary-test example and expected result in every future Pull Request, followed by a genuine peer review before merging. | Ruya reports both students agreed to this process change. |
 | How will we know it improved? | Check whether future Pull Requests include a clear test scenario, its expected result, and a meaningful review comment from the other teammate. | Measurement for the agreed action; future evidence not yet available. |
-| Who owns the action? | Both students will include clear test expectations in their contributions and review each other's changes before merging. No exact Sprint 1 hours should be invented. | Ruya reports both students agreed to the process change; Israa's confirmation of the other retrospective observations is not recorded. |
+| Who owns the action? | Both students will include clear test expectations in their contributions and review each other's changes before merging. No exact Sprint 1 hours should be invented. | Ruya reports both students agreed to the process change and Israa confirmed the other retrospective observations. |
 
 ### Sprint 1 feedback / lecturer feedback
 
@@ -104,9 +104,10 @@ Use the same planning **scenario** as Milestone 1 unless the team reports update
 - [x] Ruya reports both students confirmed the fictional 2-day STANDARD and 4-day SENIOR category limits for this teaching example, not as real HR policy.
 - [x] Available Sprint 1 self-reports are recorded transparently: Ruya approximately 3.5 h; Israa's earlier estimate approximately 2 h plus additional PR work of unknown duration. The exact team total cannot be confirmed from logs and is not claimed.
 - [x] Two **real** Sprint 1 peer PR reviews with concrete improvements and review URLs; PR #2's fit with the SOLID/AAA-focused rubric remains unresolved as noted above.
-- [x] PR #2 and PR #3 corrections applied, merged, and hosted documentation checks green on the historical `main` revision [`ee9ff49`](https://github.com/royaavision/staffFlow/actions/runs/50417503736). Any later correction needs its own check on its final revision.
+- [x] PR #2, PR #3 and PR #4 corrections applied and merged. The hosted [documentation check passed](https://github.com/royaavision/staffFlow/actions/runs/50530177430) on PR #4's merge commit [`bed4950`](https://github.com/royaavision/staffFlow/commit/bed495011fd624931d1f71c693584e828775a5f1). Any later correction needs its own check on its final revision.
 - [x] Ruya reports both students agreed to the Sprint 2 process change: one boundary example and expected result in each PR, with teammate review.
-- [ ] Israa confirms or corrects the remaining retrospective observations attributed to Ruya.
+- [x] Ruya reports Israa confirmed the remaining retrospective observations; no separate written confirmation is claimed.
+- [ ] Both students confirm or revise the provisional Sprint 2 availability (8 h each).
 - [ ] Final `main` ZIP and repository URL submitted via UKH Moodle.
 
 The unchecked boxes are **human/process completion steps**, not silently satisfied by this draft.

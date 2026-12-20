@@ -16,7 +16,7 @@
 | 2.3 Two simulated TDD episodes, 20 AAA specifications and doubles | [03-tdd-and-test-doubles.md](docs/milestone-2/03-tdd-and-test-doubles.md) |
 | 2.4 Workboard, actual-hours estimates, PR evidence and retrospective | [04-sprint-1-retrospective.md](docs/milestone-2/04-sprint-1-retrospective.md) |
 
-The fixture uses fictional E01/E02 employees and half-open date periods: `[2027-01-10, 2027-01-12)` covers Jan 10 and 11. Availability is read-only. Ruya reports both students confirmed the STANDARD 2-day and SENIOR 4-day recording caps as fictional teaching assumptions, not real HR policy. [PR #2](https://github.com/royaavision/staffFlow/pull/2) and [PR #3](https://github.com/royaavision/staffFlow/pull/3) contain real reviews and merges; Deliverable 2.4 explains the review-rubric limitation. The [last hosted run on current main](https://github.com/royaavision/staffFlow/actions/runs/50417503736) passed the earlier Milestone 1-only document gate. New edits require a new run on their final SHA.
+The fixture uses fictional E01/E02 employees and half-open date periods: `[2027-01-10, 2027-01-12)` covers Jan 10 and 11. Availability is read-only. Ruya reports both students confirmed the STANDARD 2-day and SENIOR 4-day recording caps as fictional teaching assumptions, not real HR policy. [PR #2](https://github.com/royaavision/staffFlow/pull/2), [PR #3](https://github.com/royaavision/staffFlow/pull/3), and [PR #4](https://github.com/royaavision/staffFlow/pull/4) contain genuine reviews and merges; Deliverable 2.4 explains the review-rubric limitation. The [hosted documentation run](https://github.com/royaavision/staffFlow/actions/runs/50530177430) passed on merge commit [`bed4950`](https://github.com/royaavision/staffFlow/commit/bed495011fd624931d1f71c693584e828775a5f1). New edits require a new run on their final SHA.
 
 ## Milestone 1 archive — five kickoff deliverables
 
@@ -53,9 +53,9 @@ This runs static structure checks for both milestones. GitHub Actions repeats th
 
 ## Submission and remaining team decisions
 
-1. Ruya reports both students agreed to the boundary-example PR practice for Sprint 2. Israa should confirm or correct the other retrospective observations, and both should check provisional Sprint 2 availability. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
-2. [Draft PR #4](https://github.com/royaavision/staffFlow/pull/4) contains Israa's genuine AAA-focused review, the T20 correction and her approval. Whether it falls within the lecturer's Sprint 1 timing still needs checking.
-3. After reviewed changes are merged, confirm GitHub Actions passes on the final `main` SHA. A prior green run does not cover later edits.
+1. Ruya reports both students agreed to the boundary-example PR practice for Sprint 2 and Israa confirmed the remaining retrospective observations. Both should check provisional Sprint 2 availability. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
+2. [Merged PR #4](https://github.com/royaavision/staffFlow/pull/4) contains Israa's genuine AAA-focused review, the T20 correction and her approval. Whether it falls within the lecturer's Sprint 1 timing still needs checking.
+3. GitHub Actions [passed on merge commit `bed4950`](https://github.com/royaavision/staffFlow/actions/runs/50530177430). Check it again on the final `main` SHA if later edits are merged.
 4. Check the actual Moodle format, group/individual requirement, deadline and whether university IDs are required; submit only as instructed by the lecturer.
 
 ## Team details — to complete before submission
