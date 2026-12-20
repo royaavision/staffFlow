@@ -16,7 +16,7 @@
 | 2.3 Two simulated TDD episodes, 20 AAA specifications and doubles | [03-tdd-and-test-doubles.md](docs/milestone-2/03-tdd-and-test-doubles.md) |
 | 2.4 Workboard, actual-hours estimates, PR evidence and retrospective | [04-sprint-1-retrospective.md](docs/milestone-2/04-sprint-1-retrospective.md) |
 
-The fixture uses fictional E01/E02 employees and half-open date periods: `[2027-01-10, 2027-01-12)` covers Jan 10 and 11. Availability is read-only. The proposed STANDARD 2-day and SENIOR 4-day recording caps are demonstration assumptions awaiting team confirmation. [PR #2](https://github.com/royaavision/staffFlow/pull/2) and [PR #3](https://github.com/royaavision/staffFlow/pull/3) contain real reviews and merges; Deliverable 2.4 explains the review-rubric limitation. The [last hosted run on current main](https://github.com/royaavision/staffFlow/actions/runs/50417503736) passed the earlier Milestone 1-only document gate. New edits require a new run on their final SHA.
+The fixture uses fictional E01/E02 employees and half-open date periods: `[2027-01-10, 2027-01-12)` covers Jan 10 and 11. Availability is read-only. Ruya reports both students confirmed the STANDARD 2-day and SENIOR 4-day recording caps as fictional teaching assumptions, not real HR policy. [PR #2](https://github.com/royaavision/staffFlow/pull/2) and [PR #3](https://github.com/royaavision/staffFlow/pull/3) contain real reviews and merges; Deliverable 2.4 explains the review-rubric limitation. The [last hosted run on current main](https://github.com/royaavision/staffFlow/actions/runs/50417503736) passed the earlier Milestone 1-only document gate. New edits require a new run on their final SHA.
 
 ## Milestone 1 archive — five kickoff deliverables
 
@@ -53,7 +53,7 @@ This runs static structure checks for both milestones. GitHub Actions repeats th
 
 ## Submission and remaining team decisions
 
-1. Ruya and Israa confirm or revise the fictional category caps, retrospective action, provisional Sprint 2 availability and self-reported hours. Unknown time remains unknown.
+1. Ruya and Israa confirm or revise the retrospective action and provisional Sprint 2 availability. The available Sprint 1 hour estimates are documented; unrecorded time remains unknown.
 2. Obtain a genuine teammate review focused on a SOLID contract or AAA completeness to address the PR #2 rubric risk; record the actual link and correction.
 3. After reviewed changes are merged, confirm GitHub Actions passes on the final `main` SHA. A prior green run does not cover later edits.
 4. Check the actual Moodle format, group/individual requirement, deadline and whether university IDs are required; submit only as instructed by the lecturer.

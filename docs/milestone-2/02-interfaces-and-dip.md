@@ -38,7 +38,7 @@ The `listApproved` result is a **defensive immutable snapshot**; the caller cann
 
 ## 4. Composition root — one place wires all implementations
 
-The **composition root** is the application's startup/assembly location. It owns construction, not business policy. Constructor injection makes dependencies explicit. The mapping `STANDARD -> StandardLeavePolicy(2)` and `SENIOR -> SeniorLeavePolicy(4)` is a **proposed demonstration fixture**, not formal company policy.
+The **composition root** is the application's startup/assembly location. It owns construction, not business policy. Constructor injection makes dependencies explicit. Ruya reports both students confirmed the mapping `STANDARD -> StandardLeavePolicy(2)` and `SENIOR -> SeniorLeavePolicy(4)` as a **fictional demonstration fixture**, not formal company policy.
 
 ```mermaid
 flowchart TD
